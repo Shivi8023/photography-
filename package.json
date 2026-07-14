@@ -1,0 +1,17 @@
+{
+  "name": "rk-studio-project",
+  "version": "1.0.0",
+  "description": "RK Films & Creation Multi-Repo Manager",
+  "main": "index.js",
+  "scripts": {
+    "backend": "cd backend && node server.js",
+    "frontend": "cd frontend && npm start",
+    "start": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^10.0.3"
+  }
+}
